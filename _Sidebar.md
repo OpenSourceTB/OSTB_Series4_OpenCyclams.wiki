@@ -1,21 +1,21 @@
 ## Background
 
-[Series Origin]
+[[Series Origin]]
 
-[Aims & Objectives]
+[[Aims & Objectives]]
 
-[Sources of Data]
+[[Sources of Data]]
 
 ## Synthetic Chemistry 
 
-[General Synthetic Strategy]
+[[General Synthetic Strategy]]
 
 ## Structure-Activity Relationships
 
-[First Set of Compounds]
+[[First Set of Compounds]]
 
 ## Relevant and Desirable Compounds
 
-[The Surrounding Chemical Space]
+[[The Surrounding Chemical Space]]
 
 
