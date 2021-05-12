@@ -1,0 +1,1 @@
+![JB60-2B for OSTB](https://user-images.githubusercontent.com/78768991/117906907-25859d80-b319-11eb-8fb6-ef66db4c7504.png)
