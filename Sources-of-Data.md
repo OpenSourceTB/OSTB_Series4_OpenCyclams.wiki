@@ -1,5 +1,7 @@
 ## Resources
 
+*In progress - check back soon!*
+
 ## Lab Notebooks
 
 [Klementine Burrell-Sander's GitHub ELN](https://github.com/KlementineJBS/ELN_USYD_Honours/)
@@ -7,6 +9,7 @@
 
 ## Biological Evaluations 
 
+*In progress - check back soon!*
 
 ## Papers 
 
