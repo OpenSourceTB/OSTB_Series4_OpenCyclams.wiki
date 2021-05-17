@@ -1,6 +1,6 @@
 ## Resources
 
-*In progress - check back soon!*
+*In progress - check for updates later (17/05/21)*
 
 ## Lab Notebooks
 
@@ -9,7 +9,7 @@
 
 ## Biological Evaluations 
 
-*In progress - check back soon!*
+*In progress - check for updates later (17/05/21)*
 
 ## Papers 
 
