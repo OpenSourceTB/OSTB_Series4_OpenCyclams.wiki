@@ -1,7 +1,5 @@
 ## Background
 
-[[What is Open-Source Drug Discovery?]]
-
 [[Series Origin]]
 
 [[Aims & Objectives]]
