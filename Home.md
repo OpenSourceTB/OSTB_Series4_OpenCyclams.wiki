@@ -14,5 +14,5 @@ The [Aims and Objectives](https://github.com/OpenSourceTB/OSTB_Series4_OpenCycla
 
 We're working on a resource that clearly outlines what molecules have been made, which ones are currently being worked on, and which ones are waiting to be synthesised. 
 
-Otherwise, the [Issues](https://github.com/OpenSourceTB/OSTB_Series4_OpenCyclams/issues tab is the place to go to find reactions we need help with, progress updates and more. You can open your own issue to request help or make a suggestion - all contributions are welcome! 
+Otherwise, the [Issues](https://github.com/OpenSourceTB/OSTB_Series4_OpenCyclams/issues) tab is the place to go to find reactions we need help with, progress updates and more. You can open your own issue to request help or make a suggestion - all contributions are welcome! 
 
