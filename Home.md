@@ -1,3 +1,5 @@
+## What is it?
+
 The fourth series of Open Source Tuberculosis (OSTB). The compounds are based on a set of functionalised open-chain polyamines.
 
 The background to, and status of, this project are described in the wiki (right). Active project questions are discussed in the Issues (link above). 
@@ -5,3 +7,11 @@ The background to, and status of, this project are described in the wiki (right)
 Open source drug discovery operates with [a few basic rules](https://chemistry-europe.onlinelibrary.wiley.com/doi/full/10.1002/cmdc.201900565). If you'd like to get in touch to discuss something, please raise an issue (above) or reach out on Twitter (@opensourcetb) or, as a last resort, email opensourcetb@gmail.com or XXX.
 
 Unless otherwise stated the licence for everything in OSTB is CC-BY-4.0, meaning you can do whatever you want with the contents, provided you cite OSTB.
+
+## How can you get involved?
+
+The Aims and Objectives page contains an overview of the kind of molecules we're trying to make. Anyone is welcome to start making some of the suggested modifications - currently, only one line of modification (the nature of the hydrophobic group) is being investigated, so there's plenty of options! 
+
+We're working on a resource that clearly outlines what molecules have been made, which ones are currently being worked on, and which ones are waiting to be synthesised. 
+
+Otherwise, the Issues tab is the place to go to find reactions we need help with, progress updates and more. 
