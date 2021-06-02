@@ -16,5 +16,5 @@ The [Aims and Objectives](https://github.com/OpenSourceTB/OSTB_Series4_OpenCycla
 
 You can advise on work from Klementine's [lab notebook](https://github.com/KlementineJBS/ELN_USYD_Honours) - look for Issues with the tag ["help wanted"](https://github.com/KlementineJBS/ELN_USYD_Honours/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22).   
 
-Otherwise, the [Issues](https://github.com/OpenSourceTB/OSTB_Series4_OpenCyclams/issues) tab is the place to go to find problems we need help with, progress updates and more. You can open your own issue to request help or make a suggestion - all contributions are welcome! 
+Otherwise, the [OSTB Series 4 Issues](https://github.com/OpenSourceTB/OSTB_Series4_OpenCyclams/issues) tab is the place to go to find problems we need help with, progress updates and more. You can open your own issue to request help or make a suggestion - all contributions are welcome! 
 
