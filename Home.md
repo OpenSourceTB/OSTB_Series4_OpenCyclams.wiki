@@ -12,7 +12,9 @@ Unless otherwise stated the licence for everything in OSTB is CC-BY-4.0, meaning
 
 The [Aims and Objectives](https://github.com/OpenSourceTB/OSTB_Series4_OpenCyclams/wiki/Aims-%26amp%3B-Objectives) page contains an overview of the kind of molecules we're trying to make. Anyone is welcome to start making some of the suggested modifications - currently, only one line of modification (the nature of the hydrophobic group) is being investigated, so there's plenty of options! 
 
-We're working on a resource that clearly outlines what molecules have been made, which ones are currently being worked on, and which ones are waiting to be synthesised. 
+*We're working on a resource that clearly outlines what molecules have been made, which ones are currently being worked on, and which ones are waiting to be synthesised - watch this space!*
 
-Otherwise, the [Issues](https://github.com/OpenSourceTB/OSTB_Series4_OpenCyclams/issues) tab is the place to go to find reactions we need help with, progress updates and more. You can open your own issue to request help or make a suggestion - all contributions are welcome! 
+You can advise on work from Klementine's [lab notebook](https://github.com/KlementineJBS/ELN_USYD_Honours) - look for Issues with the tag ["help wanted"](https://github.com/KlementineJBS/ELN_USYD_Honours/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22).   
+
+Otherwise, the [Issues](https://github.com/OpenSourceTB/OSTB_Series4_OpenCyclams/issues) tab is the place to go to find problems we need help with, progress updates and more. You can open your own issue to request help or make a suggestion - all contributions are welcome! 
 
