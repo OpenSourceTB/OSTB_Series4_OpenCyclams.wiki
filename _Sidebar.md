@@ -12,9 +12,11 @@
 
 ## Structure-Activity Relationships
 
-[[First Set of Compounds]]
+[[Coming soon]]
 
 ## Relevant and Desirable Compounds
+
+[[First Set of Compounds]]
 
 [[The Surrounding Chemical Space]]
 
